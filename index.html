@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4d3f">
+<title>My Drawers</title>
+<link rel="stylesheet" href="app.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+<header class="hd"><div class="hin">
+ <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#f5f3ee"/><rect x="12" y="3.5" width="12" height="9" rx="1.2" fill="#fff" stroke="#c8963e" stroke-width=".8"/><rect x="14.5" y="6" width="7" height="1" rx=".5" fill="#c8963e"/><rect x="14.5" y="8.2" width="7" height="1" rx=".5" fill="#c8963e"/><rect x="9" y="10.5" width="22" height="6" rx="1.8" fill="#2f6b55"/><rect x="6" y="17.5" width="22" height="6" rx="1.8" fill="#2f6b55"/><rect x="6" y="24.5" width="22" height="6" rx="1.8" fill="#2f6b55"/><rect x="17.5" y="12.9" width="5" height="1.3" rx=".65" fill="#f5f3ee"/><rect x="14.5" y="19.9" width="5" height="1.3" rx=".65" fill="#f5f3ee"/><rect x="14.5" y="26.9" width="5" height="1.3" rx=".65" fill="#f5f3ee"/></svg><a href="#home" style="text-decoration:none">My Drawers</a><span class="f1"></span><span class="sync" id="sync" hidden></span><button class="iconbtn" id="menu" aria-label="Menu"><i data-lucide="menu"></i></button></div>
+ <form class="srch" id="sform" role="search"><i data-lucide="search"></i><input id="q" type="search" placeholder="Search documents and the words inside them" aria-label="Search documents" autocomplete="off"><button type="button" class="iconbtn" id="qx" aria-label="Clear search" hidden><i data-lucide="x"></i></button></form>
+</div></header>
+<main id="app" aria-live="polite"></main>
+<button class="fab" id="fab" hidden><i data-lucide="plus"></i>Add</button>
+<div id="lock" class="lock" hidden></div>
+<script src="pdf.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
